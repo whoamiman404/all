@@ -1,0 +1,11 @@
+{
+    "name": "complaint-management-system",
+    "version": "1.0.0",
+    "description": "Frontend for complaint management system",
+    "scripts": {
+        "build": "echo 'No build step required'",
+        "start": "echo 'Serve via web server'"
+    },
+    "dependencies": {},
+    "devDependencies": {}
+}

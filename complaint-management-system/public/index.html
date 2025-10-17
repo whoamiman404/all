@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Complaint Management System</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+
+<body class="bg-gray-100">
+    <div class="container mx-auto p-4">
+        <h1 class="text-3xl font-bold mb-6 text-center">Complaint Management System</h1>
+
+        <!-- Complaint Form -->
+        <div class="bg-white p-6 rounded-lg shadow-md mb-6">
+            <h2 class="text-2xl font-semibold mb-4">Submit a Complaint</h2>
+            <form id="complaintForm" class="space-y-4">
+                <div>
+                    <label class="block text-sm font-medium">Category</label>
+                    <input type="text" name="category" class="w-full p-2 border rounded" required>
+                </div>
+                <div>
+                    <label class="block text-sm font-medium">Sub-Category</label>
+                    <input type="text" name="sub_category" class="w-full p-2 border rounded" required>
+                </div>
+                <div>
+                    <label class="block text-sm font-medium">Description</label>
+                    <textarea name="description" class="w-full p-2 border rounded" required></textarea>
+                </div>
+                <div>
+                    <label class="block text-sm font-medium">Priority</label>
+                    <select name="priority_id" class="w-full p-2 border rounded" required>
+                        <option value="1">High</option>
+                        <option value="2">Medium</option>
+                        <option value="3">Low</option>
+                    </select>
+                </div>
+                <button type="submit" class="bg-blue-500 text-white px-4 py-2 rounded hover:bg-blue-600">Submit</button>
+            </form>
+        </div>
+
+        <!-- Complaints List -->
+        <div class="bg-white p-6 rounded-lg shadow-md">
+            <h2 class="text-2xl font-semibold mb-4">Complaints</h2>
+            <div id="complaintsList" class="space-y-4"></div>
+        </div>
+    </div>
+    <script src="../assets/js/main.js"></script>
+</body>
+
+</html>

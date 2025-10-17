@@ -1,0 +1,12 @@
+{
+    "name": "complaint-management-system",
+    "description": "A full-stack complaint management system",
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "api/"
+        }
+    }
+}
